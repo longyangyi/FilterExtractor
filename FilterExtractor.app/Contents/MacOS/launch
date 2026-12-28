@@ -1,0 +1,6 @@
+#!/bin/bash
+cd "$(dirname "$0")/../../.." || exit 1
+if [ ! -x .venv/bin/python ]; then
+    exec open "$PWD/run.command"
+fi
+exec .venv/bin/python app.py
